@@ -29,7 +29,10 @@ int main(){
 		}
 		if(cc==2){
 			for(int i=0;i<(int)a.size();i++){
-				cout<<a[i]<<" ";
+				if(i!=0){
+					cout<<" ";
+				}
+				cout<<a[i];
 			}
 			cout<<endl;
 		}
