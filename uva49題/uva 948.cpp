@@ -7,6 +7,7 @@ int main(){
 	for(int i=0;i<n;i++){
 		cc=0;
 		cin>>nub;
+		cout<<nub<<" = ";
 		while(a[0]<nub){
 			a.emplace_front(a[0]+a[1]);
 		}
