@@ -6,7 +6,7 @@ int main(){
 	string z[4]={"shata","hajar","lakh","kuti"};
 	deque<int> c;
 	while(cin>>a){
-		cout<<n<<".";
+		printf("%4d.",n);
 		k=0;
 		c.clear();
 		do{
