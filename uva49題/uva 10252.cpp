@@ -2,7 +2,7 @@
 using namespace std;
 int main(){
 	string a,b;
-	while(cin>>a>>b){
+	while(getline(cin,a)&&getline(cin,b)){
 		sort(a.begin(),a.end());
 		sort(b.begin(),b.end());
 		for(int i=0;i<(int)a.length();i++){
