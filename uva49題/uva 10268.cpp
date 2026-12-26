@@ -2,7 +2,7 @@
 using namespace std;
 int main(){
 	long long x,b,sum,y;
-	vector<int> a;
+	vector<long long> a;
 	string c;
 	while(cin>>x){
 		sum=0;
@@ -18,7 +18,7 @@ int main(){
 			if(y-i-2<0){
 				break;
 			}
-			sum+=pow(x,y-i-2)*a[i]*(y-i-1);
+			sum=sum*x+a[i]*(y-i-1);
 		}
 		cout<<sum<<endl;
 	}
